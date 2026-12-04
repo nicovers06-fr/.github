@@ -32,7 +32,7 @@
 
 Explore une vallée alpine en 3D depuis ton navigateur. Le portfolio réunit un chalet, un mini-golf et des portails vers mes expériences XR.
 
-<a href="https://github.com/nicovers06-fr/nicovers06.fr"><img src="https://img.shields.io/badge/Voir_le_d%C3%A9p%C3%B4t-24292f?logo=github&amp;logoColor=white" alt="Voir le dépôt GitHub de Portfolio XR · Vallée alpine"></a> <a href="https://nicovers06.fr"><img src="https://img.shields.io/badge/Ouvrir_en_production-0969da" alt="Ouvrir Portfolio XR · Vallée alpine en production"></a>
+<a href="https://github.com/nicovers06-fr/nicovers06.fr"><img src="https://img.shields.io/badge/Voir_le_d%C3%A9p%C3%B4t-24292f?logo=github&amp;logoColor=white" alt="Voir le dépôt GitHub de Portfolio XR · Vallée alpine"></a> <a href="https://nicovers06.fr"><img src="https://img.shields.io/badge/Visiter-0969da" alt="Visiter Portfolio XR · Vallée alpine"></a>
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/265f.png" width="28" height="28" alt=""> Chess XR
 
@@ -40,7 +40,7 @@ Explore une vallée alpine en 3D depuis ton navigateur. Le portfolio réunit un 
 
 Incarne un pion et découvre le plateau à sa hauteur. Joue contre un bot ou rejoins une partie sur invitation.
 
-<a href="https://chess-xr.nicovers06.fr"><img src="https://img.shields.io/badge/Ouvrir_en_production-0969da" alt="Ouvrir Chess XR en production"></a>
+<a href="https://chess-xr.nicovers06.fr"><img src="https://img.shields.io/badge/Visiter-0969da" alt="Visiter Chess XR"></a>
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d9.png" width="28" height="28" alt=""> Monopoly XR
 
@@ -48,4 +48,4 @@ Incarne un pion et découvre le plateau à sa hauteur. Joue contre un bot ou rej
 
 Parcours un plateau transformé en ville 3D, en solo avec des adversaires simulés ou en multijoueur.
 
-<a href="https://monopoly-xr.nicovers06.fr"><img src="https://img.shields.io/badge/Ouvrir_en_production-0969da" alt="Ouvrir Monopoly XR en production"></a>
+<a href="https://monopoly-xr.nicovers06.fr"><img src="https://img.shields.io/badge/Visiter-0969da" alt="Visiter Monopoly XR"></a>
