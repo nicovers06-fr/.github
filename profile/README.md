@@ -1,8 +1,8 @@
-<p align="center">
+<p>
   <img src="https://placehold.co/180x270/172554/ffffff.png?text=Avatar+VR" width="180" height="270" alt="Emplacement provisoire pour l’avatar VR de nicovers06.fr">
 </p>
 
-<h1 align="center">Bienvenue sur nicovers06.fr</h1>
+# Bienvenue sur nicovers06.fr
 
 Je crée des expériences immersives pour le Web. J’y explore différentes façons de visiter un lieu, de regarder un plateau de jeu ou de se retrouver dans un monde en 3D.
 
