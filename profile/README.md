@@ -22,6 +22,6 @@ Un prototype d’échecs immersifs qui fait découvrir le plateau à hauteur de 
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d9.png" width="28" height="28" alt=""> Monopoly XR
 
-![Écran d’accueil de Monopoly XR avec vue aérienne du plateau](images/monopoly-xr.png)
+![Écran d’accueil de Monopoly XR avec vue aérienne du plateau](images/monopoly-xr-accueil.png)
 
 Une expérience où le plateau de jeu devient une ville en 3D à parcourir.
