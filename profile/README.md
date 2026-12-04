@@ -1,5 +1,5 @@
 <p>
-  <img src="https://placehold.co/180x270/172554/ffffff.png?text=Avatar+VR" width="180" height="270" alt="Emplacement provisoire pour l’avatar VR de nicovers06.fr">
+  <img src="images/avatar-vr.png" width="180" alt="Figurine de Nicolas Choquet">
 </p>
 
 # Bienvenue sur nicovers06.fr
