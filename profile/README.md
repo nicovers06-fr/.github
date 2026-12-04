@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/blanc-deux-etages.png">
-  <source media="(prefers-color-scheme: light)" srcset="images/noir-deux-etages.png">
-  <img src="images/noir-deux-etages.png" width="240" alt="Logo nicovers06.fr">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/blanc-deux-etages.png">
+    <source media="(prefers-color-scheme: light)" srcset="images/noir-deux-etages.png">
+    <img src="images/noir-deux-etages.png" width="240" alt="Logo nicovers06.fr">
+  </picture>
+</p>
 
 <table>
   <tr>
