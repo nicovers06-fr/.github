@@ -8,14 +8,14 @@ Je crée des expériences immersives pour le Web. J’y explore différentes fa�
 
 ## Mes projets
 
-### Portfolio XR · Vallée alpine
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d4.png" width="28" height="28" alt=""> Portfolio XR · Vallée alpine
 
 Mon portfolio prend la forme d’une vallée alpine à explorer depuis le navigateur.
 
-### Chess XR
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/265f.png" width="28" height="28" alt=""> Chess XR
 
 Un prototype d’échecs immersifs qui fait découvrir le plateau à hauteur de pion.
 
-### Monopoly XR
+### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d9.png" width="28" height="28" alt=""> Monopoly XR
 
 Une expérience où le plateau de jeu devient une ville en 3D à parcourir.
