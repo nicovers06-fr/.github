@@ -16,7 +16,7 @@ Mon portfolio prend la forme d’une vallée alpine à explorer depuis le naviga
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/265f.png" width="28" height="28" alt=""> Chess XR
 
-![Partie solo de Chess XR à hauteur de pion](${newImage})
+![Partie solo de Chess XR à hauteur de pion](images/chess-xr-partie.jpg)
 
 Un prototype d’échecs immersifs qui fait découvrir le plateau à hauteur de pion.
 
