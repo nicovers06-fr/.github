@@ -30,7 +30,7 @@
 
 ![Vue panoramique de la vallée alpine](https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/portfolio-vallee.jpg)
 
-Mon portfolio prend la forme d’une vallée alpine à explorer depuis le navigateur.
+Explore une vallée alpine en 3D depuis ton navigateur. Le portfolio réunit un chalet, un mini-golf et des portails vers mes expériences XR.
 
 <a href="https://github.com/nicovers06-fr/nicovers06.fr"><img src="https://img.shields.io/badge/Voir_le_d%C3%A9p%C3%B4t-24292f?logo=github&amp;logoColor=white" alt="Voir le dépôt GitHub de Portfolio XR · Vallée alpine"></a>
 
@@ -38,10 +38,10 @@ Mon portfolio prend la forme d’une vallée alpine à explorer depuis le naviga
 
 ![Partie solo de Chess XR à hauteur de pion](https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/chess-xr-partie.jpg)
 
-Un prototype d’échecs immersifs qui fait découvrir le plateau à hauteur de pion.
+Incarne un pion et découvre le plateau à sa hauteur. Joue contre un bot ou rejoins une partie sur invitation.
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d9.png" width="28" height="28" alt=""> Monopoly XR
 
 ![Écran d’accueil de Monopoly XR avec vue aérienne du plateau](https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/monopoly-xr-accueil.png)
 
-Une expérience où le plateau de jeu devient une ville en 3D à parcourir.
+Parcours un plateau transformé en ville 3D, en solo avec des adversaires simulés ou en multijoueur.
