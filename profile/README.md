@@ -1,10 +1,14 @@
-<p>
-  <img src="images/avatar-vr.png" width="180" alt="Figurine de Nicolas Choquet">
-</p>
-
-# Bienvenue sur nicovers06.fr
-
-Je crée des expériences immersives pour le Web. J’y explore différentes façons de visiter un lieu, de regarder un plateau de jeu ou de se retrouver dans un monde en 3D.
+<table>
+  <tr>
+    <td>
+      <img src="images/avatar-vr.png" width="180" alt="Figurine de Nicolas Choquet">
+    </td>
+    <td>
+      <h1>Bienvenue sur nicovers06.fr</h1>
+      <p>Je crée des expériences immersives pour le Web. J’y explore différentes façons de visiter un lieu, de regarder un plateau de jeu ou de se retrouver dans un monde en 3D.</p>
+    </td>
+  </tr>
+</table>
 
 ## Mes projets
 
