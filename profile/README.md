@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://placehold.co/144x144/172554/ffffff.png?text=NC" width="144" height="144" alt="Avatar provisoire de nicovers06.fr">
+  <img src="https://placehold.co/180x270/172554/ffffff.png?text=Avatar+VR" width="180" height="270" alt="Emplacement provisoire pour l’avatar VR de nicovers06.fr">
 </p>
 
 <h1 align="center">Bienvenue sur nicovers06.fr</h1>
