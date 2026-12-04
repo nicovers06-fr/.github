@@ -32,6 +32,8 @@
 
 Mon portfolio prend la forme d’une vallée alpine à explorer depuis le navigateur.
 
+<a href="https://github.com/nicovers06-fr/nicovers06.fr"><img src="https://img.shields.io/badge/Voir_le_d%C3%A9p%C3%B4t-24292f?logo=github&amp;logoColor=white" alt="Voir le dépôt GitHub de Portfolio XR · Vallée alpine"></a>
+
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/265f.png" width="28" height="28" alt=""> Chess XR
 
 ![Partie solo de Chess XR à hauteur de pion](https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/chess-xr-partie.jpg)
