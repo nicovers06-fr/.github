@@ -28,7 +28,7 @@
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d4.png" width="28" height="28" alt=""> Portfolio XR · Vallée alpine
 
-![Vue panoramique de la vallée alpine](images/portfolio.webp)
+![Vue panoramique de la vallée alpine](images/portfolio-vallee.jpg)
 
 Mon portfolio prend la forme d’une vallée alpine à explorer depuis le navigateur.
 
