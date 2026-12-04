@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/blanc-deux-etages.png">
-    <source media="(prefers-color-scheme: light)" srcset="images/noir-deux-etages.png">
-    <img src="images/noir-deux-etages.png" width="240" alt="Logo nicovers06.fr">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/blanc-deux-etages.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/noir-deux-etages.png">
+    <img src="https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/noir-deux-etages.png" width="240" alt="Logo nicovers06.fr">
   </picture>
 </p>
 
 <table>
   <tr>
     <td rowspan="2">
-      <img src="images/avatar-vr.png" width="180" alt="Figurine de Nicolas Choquet">
+      <img src="https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/avatar-vr.png" width="180" alt="Figurine de Nicolas Choquet">
     </td>
     <td>
       <h1>Bienvenue sur nicovers06.fr</h1>
@@ -28,18 +28,18 @@
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d4.png" width="28" height="28" alt=""> Portfolio XR · Vallée alpine
 
-![Vue panoramique de la vallée alpine](images/portfolio-vallee.jpg)
+![Vue panoramique de la vallée alpine](https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/portfolio-vallee.jpg)
 
 Mon portfolio prend la forme d’une vallée alpine à explorer depuis le navigateur.
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/265f.png" width="28" height="28" alt=""> Chess XR
 
-![Partie solo de Chess XR à hauteur de pion](images/chess-xr-partie.jpg)
+![Partie solo de Chess XR à hauteur de pion](https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/chess-xr-partie.jpg)
 
 Un prototype d’échecs immersifs qui fait découvrir le plateau à hauteur de pion.
 
 ### <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f3d9.png" width="28" height="28" alt=""> Monopoly XR
 
-![Écran d’accueil de Monopoly XR avec vue aérienne du plateau](images/monopoly-xr-accueil.png)
+![Écran d’accueil de Monopoly XR avec vue aérienne du plateau](https://raw.githubusercontent.com/nicovers06-fr/.github/main/profile/images/monopoly-xr-accueil.png)
 
 Une expérience où le plateau de jeu devient une ville en 3D à parcourir.
